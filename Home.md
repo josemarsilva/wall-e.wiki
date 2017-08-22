@@ -7,8 +7,7 @@
 
 
 # Command line arguments
-`
-usage: wall-e [options]
+`usage: wall-e [options]
  -1,--param#1 <arg>      parameter #1 - use %1% to reference inside script
  -2,--param#2 <arg>      parameter #2 - use %2% to reference inside script
  -3,--param#3 <arg>      parameter #3 - use %3% to reference inside script
@@ -19,8 +18,7 @@ usage: wall-e [options]
  -8,--param#8 <arg>      parameter #8 - use %8% to reference inside script
  -f,--scriptfile <arg>   script file to be executed
  -h,--help               shows usage help message
- -H,--help-command       shows script language sintax help
-`
+ -H,--help-command       shows script language sintax help`
 
 # Wall-e Script Language
 
