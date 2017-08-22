@@ -8,9 +8,7 @@
 
 # Command line arguments
 `usage: wall-e [options]
-  -f,--scriptfile <arg>   script file to be executed
-  -h,--help               shows usage help message
-  -H,--help-command       shows script language sintax help`
+ -f bla`
 
 
 # Wall-e Script Language
@@ -21,6 +19,9 @@ List of script commands implemented:
 * sendKeys "keys"
 * click
 * saveTableAs "filename"
+
+
+# Examples
 
 
 # License
