@@ -7,7 +7,9 @@
 
 
 # Command line arguments
-`aa`
+`usage: wall-e [options]
+
+`
 
 # Wall-e Script Language
 
