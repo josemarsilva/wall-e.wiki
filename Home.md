@@ -15,12 +15,12 @@
 
 # Wall-e Script Language
 List of script commands implemented:
-* get "<url>"
-* wait <milliseconds>
-* findElementByxpath "<xpath>"
-* sendKeys "<keys>"
+* get "url"
+* wait milliseconds
+* findElementByxpath "xpath"
+* sendKeys "keys"
 * click
-* saveTableAs "<filename>"
+* saveTableAs "filename"
 
 
 # License
