@@ -10,7 +10,7 @@
 `Usage: wall-e [options]
 `
 
-# Script Language
+# Wall-e Script Language
 
 
 # License
