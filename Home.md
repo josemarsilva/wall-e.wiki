@@ -26,3 +26,7 @@ List of script commands implemented:
 
 # 6. License
 GNU GENERAL PUBLIC LICENSE - Version 3.0
+
+# 9. References
+* [[http://toolsqa.com/selenium-ide-tutorial/]]
+* [[http://www.software-testing-tutorials-automation.com/p/selenium-webdriver.html]]
