@@ -1,17 +1,37 @@
 # 1. Welcome to the Wall-e
-*Wall-e*  is an automation script execution robot
 
+*Wall-e*  is an automation script execution robot.
 
 # 2. What is Wall-e for?
 *Wall-e* is usefull tool to automate repetitive tasks that uses web browser, like fill forms, extract tables from web pages to Excel, fulfillment web forms based on Excel worksheets, etc.
 
 
 # 3. Command line arguments
-`usage: wall-e [options]
- -f FilenameScriptCommand.txt`
+
+```
+C:\> java -jar wall-e.jar
+Missing required option: f
+usage: wall-e [options]
+ -1,--param#1 <arg>      parameter #1 - use %1% to reference inside script
+ -2,--param#2 <arg>      parameter #2 - use %2% to reference inside script
+ -3,--param#3 <arg>      parameter #3 - use %3% to reference inside script
+ -4,--param#4 <arg>      parameter #4 - use %4% to reference inside script
+ -5,--param#5 <arg>      parameter #5 - use %5% to reference inside script
+ -6,--param#6 <arg>      parameter #6 - use %6% to reference inside script
+ -7,--param#7 <arg>      parameter #7 - use %7% to reference inside script
+ -8,--param#8 <arg>      parameter #8 - use %8% to reference inside script
+ -f,--scriptfile <arg>   script file to be executed
+ -h,--help               shows usage help message
+ -H,--help-command       shows script language sintax help
+```
 
 
 # 4. Wall-e Script Language
+
+Command | Parameter(s) | Description 
+a       | b            |
+
+
 List of script commands implemented:
 * get "url"
 * wait milliseconds
@@ -27,6 +47,10 @@ List of script commands implemented:
 # 6. License
 GNU GENERAL PUBLIC LICENSE - Version 3.0
 
-# 9. References
+# 7. References
 * [[http://toolsqa.com/selenium-ide-tutorial/]]
 * [[http://www.software-testing-tutorials-automation.com/p/selenium-webdriver.html]]
+
+----
+
+![wall-e](https://github.com/josemarsilva/wall-e/blob/master/doc/images/wall-e.jpg) 
