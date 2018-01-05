@@ -1,17 +1,17 @@
-# Welcome to the Wall-e wiki!
-*Wall-e*  is an automated script execution robot
+# 1. Welcome to the Wall-e
+*Wall-e*  is an automation script execution robot
 
 
-# What is Wall-e for?
-*Wall-e* is usefull tool to automate repetitive tasks
+# 2. What is Wall-e for?
+*Wall-e* is usefull tool to automate repetitive tasks that uses web browser, like fill forms, extract tables from web pages to Excel, etc.
 
 
-# Command line arguments
+# 3. Command line arguments
 `usage: wall-e [options]
- -f bla`
+ -f FilenameScriptCommand.txt`
 
 
-# Wall-e Script Language
+# 4. Wall-e Script Language
 List of script commands implemented:
 * get "url"
 * wait milliseconds
@@ -21,8 +21,8 @@ List of script commands implemented:
 * saveTableAs "filename"
 
 
-# Examples
+# 5. Examples
 
 
-# License
+# 6. License
 GNU GENERAL PUBLIC LICENSE - Version 3.0
