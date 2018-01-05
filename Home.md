@@ -28,17 +28,19 @@ usage: wall-e [options]
 
 # 4. Wall-e Script Language
 
-Command | Parameter(s) | Description 
-a       | b            |
-
-
-List of script commands implemented:
-* get "url"
-* wait milliseconds
-* findElementByxpath "xpath"
-* sendKeys "keys"
-* click
-* saveTableAs "filename"
+ Command                 | Parameter(s) | Description                              |
+| ---------------------- | ------------ | ---------------------------------------- |
+| **clear**              |              | Clear the content of last web element found |
+| **click**              |              | Click on the last web element found         |
+| **exportTableAsCsv**   | *filename*   | Export the last web elemnt found (must be a table) to a file in .csv format |
+| **findElementByXPath** | *xPath*      | Find an web element on the current page using xPath expression |
+| **get**                | *url*        | Get url                                       |
+| **restoreTextFrom**    | *variable*   | Restore text attribute value from variable to last web element found |
+| **selectOptionBy**     | \[ visiableText \| index \| value \], *param-argument* | Select a combo-box option by \[ visiableText \| index \| value \] |
+| **sendKeys**           | *keysToSend* |
+| **storeTextInto**      | *variable*   | Store into a variable the text value of last web element found |
+| **submit**             |              | Submit the web form                           |
+| **wait**               | *millisecs*  | Wait millisecs amount of time                 |
 
 
 # 5. Examples
