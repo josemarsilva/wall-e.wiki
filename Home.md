@@ -35,12 +35,12 @@ usage: wall-e [options]
 | ---------------------- | ------------ | ---------------------------------------- |
 | **clear**              |              | Clear the content of last web element found |
 | **click**              |              | Click on the last web element found         |
-| **exportTableAsCsv**   | *filename*   | Export the last web elemnt found (must be a table) to a file in .csv format |
+| **loadTableFrom**      | *dataSourceType*, *dataSource* | Load table from datasource. When *dataSourceType* is `excel` Then *dataSource* is Excel filename specification. When *dataSourceType* is `htmlTable` Then *dataSource* is xPath of table web element to be loaded |
 | **findElementByXPath** | *xPath*      | Find an web element on the current page using xPath expression |
 | **get**                | *url*        | Get url                                       |
 | **restoreTextFrom**    | *variable*   | Restore text attribute value from variable to last web element found |
-| **selectOptionBy**     | *optionBy*, *param* | Select a combo-box option by \[ `visiableText` \| `index` \| `value` \] using parameter |
-| **sendKeys**           | *keysToSend* | Send keys to the last web element found |
+| **selectOptionBy**     | *optionByType*, *optionByValue* | Select a combo-box with option. When *optionByType* is `visiableText` Then *optionByValue* is combo-box visible text to be selected. When *optionByType* is `index` Then *optionByValue* is combo-box index position to be selected. When *optionByType* is `value` Then *optionByValue* is combo-box value to be selected. |
+| **sendKeys**           | *keysToSend* | Send *keysToSend* to the last web element found |
 | **storeTextInto**      | *variable*   | Store into a variable the text value of last web element found |
 | **submit**             |              | Submit the web form                           |
 | **wait**               | *millisecs*  | Wait millisecs amount of time                 |
