@@ -3,7 +3,10 @@
 *Wall-e*  is an automation script execution robot.
 
 # 2. What is Wall-e for?
-*Wall-e* is usefull tool to automate repetitive tasks that uses web browser, like navigate between dozens of web pages, fulfillment of web pages forms based on Excel worksheets and extract data from html tables into Excel worksheets.
+*Wall-e* is usefull tool to automate repetitive tasks like:
+* navigate between of web pages getting url, clicking links, sending/getting text to/from datafields
+* fulfillment of web pages forms based on Excel worksheets
+* extract data from html tables into Excel worksheets
 
 
 # 3. Command line arguments
@@ -43,7 +46,7 @@ usage: wall-e [options]
 | **wait**               | *millisecs*  | Wait millisecs amount of time                 |
 
 
-# 5. Examples
+# 5. Usage Examples
 
 
 # 6. License
