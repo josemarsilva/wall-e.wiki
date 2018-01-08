@@ -36,8 +36,8 @@ usage: wall-e [options]
 | **findElementByXPath** | *xPath*      | Find an web element on the current page using xPath expression |
 | **get**                | *url*        | Get url                                       |
 | **restoreTextFrom**    | *variable*   | Restore text attribute value from variable to last web element found |
-| **selectOptionBy**     | \[ visiableText \| index \| value \], *param-argument* | Select a combo-box option by \[ visiableText \| index \| value \] |
-| **sendKeys**           | *keysToSend* |
+| **selectOptionBy**     | *optionBy*, *param* | Select a combo-box option by \[ `visiableText` \| `index` \| `value` \] using parameter |
+| **sendKeys**           | *keysToSend* | Send keys to the last web element found |
 | **storeTextInto**      | *variable*   | Store into a variable the text value of last web element found |
 | **submit**             |              | Submit the web form                           |
 | **wait**               | *millisecs*  | Wait millisecs amount of time                 |
@@ -52,6 +52,7 @@ GNU GENERAL PUBLIC LICENSE - Version 3.0
 # 7. References
 * [[http://toolsqa.com/selenium-ide-tutorial/]]
 * [[http://www.software-testing-tutorials-automation.com/p/selenium-webdriver.html]]
+* [[https://github.com/uklimaschewski/EvalEx]]
 
 ----
 
