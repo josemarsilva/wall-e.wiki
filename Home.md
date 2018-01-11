@@ -55,6 +55,7 @@ GNU GENERAL PUBLIC LICENSE - Version 3.0
 * [[http://toolsqa.com/selenium-ide-tutorial/]]
 * [[http://www.software-testing-tutorials-automation.com/p/selenium-webdriver.html]]
 * [[https://github.com/uklimaschewski/EvalEx]]
+* [[https://www.tutorialspoint.com/compiler_design/compiler_design_symbol_table.htm]]
 
 ----
 
