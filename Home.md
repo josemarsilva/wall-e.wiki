@@ -35,7 +35,7 @@ usage: wall-e [options]
 | ---------------------- | ------------ | ---------------------------------------- |
 | **clear**              |              | Clear the content of last web element found |
 | **click**              |              | Click on the last web element found         |
-| **loadTableFrom**      | *tableName*, *dataSourceType*, *dataSource* | Load table from datasource. When *dataSourceType* is `excel` Then *dataSource* is Excel filename specification. When *dataSourceType* is `htmlTable` Then *dataSource* is xPath of table web element to be loaded |
+| **loadTableFrom**      | *tableName*, *dataSourceType*, *dataSource* | Load into *tableName* symbol data from datasource. When *dataSourceType* is `excel` Then *dataSource* is Excel filename specification. When *dataSourceType* is `htmlTable` Then *dataSource* is xPath of table web element to be loaded |
 | **findElementByXPath** | *xPath*      | Find an web element on the current page using xPath expression |
 | **get**                | *url*        | Get url                                       |
 | **restoreTextFrom**    | *variable*   | Restore text attribute value from variable to last web element found |
