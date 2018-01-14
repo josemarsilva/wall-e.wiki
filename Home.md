@@ -15,14 +15,14 @@
 C:\> java -jar wall-e.jar
 Missing required option: f
 usage: wall-e [options]
- -1,--args#1 <arg>      parameter argument #1 - use `args[1]` to reference inside script
- -2,--args#2 <arg>      parameter argument #2 - use `args[2]` to reference inside script
- -3,--args#3 <arg>      parameter argument #3 - use `args[3]` to reference inside script
- -4,--args#4 <arg>      parameter argument #4 - use `args[4]` to reference inside script
- -5,--args#5 <arg>      parameter argument #5 - use `args[5]` to reference inside script
- -6,--args#6 <arg>      parameter argument #6 - use `args[6]` to reference inside script
- -7,--args#7 <arg>      parameter argument #7 - use `args[7]` to reference inside script
- -8,--args#8 <arg>      parameter argument #8 - use `args[8]` to reference inside script
+ -1,--args#1 <arg>      parameter argument #1 - use args[1] to reference inside script
+ -2,--args#2 <arg>      parameter argument #2 - use args[2] to reference inside script
+ -3,--args#3 <arg>      parameter argument #3 - use args[3] to reference inside script
+ -4,--args#4 <arg>      parameter argument #4 - use args[4] to reference inside script
+ -5,--args#5 <arg>      parameter argument #5 - use args[5] to reference inside script
+ -6,--args#6 <arg>      parameter argument #6 - use args[6] to reference inside script
+ -7,--args#7 <arg>      parameter argument #7 - use args[7] to reference inside script
+ -8,--args#8 <arg>      parameter argument #8 - use args[8] to reference inside script
  -f,--scriptfile <arg>   script file to be executed
  -h,--help               shows usage help message
  -H,--help-command       shows script language sintax help
