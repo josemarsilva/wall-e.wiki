@@ -62,7 +62,8 @@ wait                10000
 ```
 
 
-## 5.2. Using 8 possibilities of args[i] from command line inside script
+## 5.2. Using possibility to pass command line parameter arguments to script
+Command line arguments parameters are usefull to pass username and password to script. It's dangerous store password inside a simple text file for wall-e script commands.
 
 ```
 C:\> java -jar wall-e.jar -1 I -2 have -3 been -4 here!
