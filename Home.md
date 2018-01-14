@@ -64,7 +64,7 @@ wait                10000
 ```
 
 
-## 5.2. Using possibility to pass command line parameter arguments to script
+## 5.2. Using command line parameter arguments inside script
 Command line arguments parameters are usefull to pass username and password to script. It's dangerous store password inside a simple text file for wall-e script commands.
 
 ```
