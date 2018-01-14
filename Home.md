@@ -47,6 +47,23 @@ usage: wall-e [options]
 
 # 5. Usage Examples
 
+## 5.1. Wall-e saying "Hello World" in Google Search Page
+
+```
+#
+# Get url
+#
+get                 "http://google.com"
+wait                5000
+findElementByXPath  .//*[@id='lst-ib']
+click
+sendkeys            "Wall-e automation robot is saying: Hello world!"
+wait                5000
+```
+
+
+## 5.2. Wall-e Hello World in Google page
+
 
 # 6. License
 GNU GENERAL PUBLIC LICENSE - Version 3.0
