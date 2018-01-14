@@ -43,7 +43,7 @@ usage: wall-e [options]
 | **selectOptionBy**     | *optionByType*, *optionByValue* | Select a combo-box with option. When *optionByType* is `visiableText` Then *optionByValue* is combo-box visible text to be selected. When *optionByType* is `index` Then *optionByValue* is combo-box index position to be selected. When *optionByType* is `value` Then *optionByValue* is combo-box value to be selected. |
 | **sendKeys**           | *expression* | Send keys evaluated by *expression* to `lastWebElementFound` |
 | **sendKeyEnter**       |              | Send Enter keys to `lastWebElementFound` |
-| **setExpressionToVariable** | *expression*, *variable* | Sets result evaluated by *expression* into *variable*. `lastWebElementFound` is an internal variable |
+| **setExpressionToVariable** | *expression*, *variable* | Sets result evaluated by *expression* into *variable*. If *variable* does not exists then it is automatically created. You also can reference `lastWebElementFound` internal variable |
 | **wait**               | *millisecs*  | Wait millisecs amount of time                 |
 
 
