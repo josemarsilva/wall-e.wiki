@@ -34,14 +34,14 @@ usage: wall-e [options]
  Command                 | Parameter(s) | Description                              |
 | ---------------------- | ------------ | ---------------------------------------- |
 | \#                     |              | Remark all line.                          |
-| **clear**              |              | Clear the content of last web element found |
-| **click**              |              | Click on the last web element found         |
+| **clear**              |              | Clear the content of `lastWebElementFound` |
+| **click**              |              | Click on the `lastWebElementFound`         |
 | **if**                 | *expression* | Flow Control Conditional. When *expression* is true Then flow control goes to correspondent `then` command otherwise flow control goes to `else` command (if present on script) or to `endIf` command |
 | **loadTableFrom**      | *tableName*, *dataSourceType*, *dataSource* | Load into *tableName* symbol data from datasource. When *dataSourceType* is `excel` Then *dataSource* is Excel filename specification. When *dataSourceType* is `htmlTable` Then *dataSource* is xPath of table web element to be loaded |
-| **findElementByXPath** | *xPath*      | Find an web element on the current page using xPath expression |
+| **findElementByXPath** | *xPath*      | Find an web element on the current page using xPath expression. Element found can be referenced by `lastWebElementFound` |
 | **get**                | *url*        | Get url                                       |
 | **selectOptionBy**     | *optionByType*, *optionByValue* | Select a combo-box with option. When *optionByType* is `visiableText` Then *optionByValue* is combo-box visible text to be selected. When *optionByType* is `index` Then *optionByValue* is combo-box index position to be selected. When *optionByType* is `value` Then *optionByValue* is combo-box value to be selected. |
-| **sendKeys**           | *expression* | Send keys evaluated by *expression* to the last web element found |
+| **sendKeys**           | *expression* | Send keys evaluated by *expression* to `lastWebElementFound` |
 | **wait**               | *millisecs*  | Wait millisecs amount of time                 |
 
 
