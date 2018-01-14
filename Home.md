@@ -42,6 +42,7 @@ usage: wall-e [options]
 | **get**                | *url*        | Get url                                       |
 | **selectOptionBy**     | *optionByType*, *optionByValue* | Select a combo-box with option. When *optionByType* is `visiableText` Then *optionByValue* is combo-box visible text to be selected. When *optionByType* is `index` Then *optionByValue* is combo-box index position to be selected. When *optionByType* is `value` Then *optionByValue* is combo-box value to be selected. |
 | **sendKeys**           | *expression* | Send keys evaluated by *expression* to `lastWebElementFound` |
+| **sendKeyEnter**       |              | Send Enter keys to `lastWebElementFound` |
 | **wait**               | *millisecs*  | Wait millisecs amount of time                 |
 
 
@@ -58,6 +59,7 @@ wait                5000
 findElementByXPath  .//*[@id='lst-ib']
 click
 sendkeys            "Wall-e automation robot is saying: Hello world!"
+sendkeyEnter
 wait                10000
 ```
 
@@ -75,6 +77,7 @@ wait                5000
 findElementByXPath  .//*[@id='lst-ib']
 click
 sendkeys            "Wall-e automation robot arguments are args[1] args[2] args[3] args[4]"
+sendkeyEnter
 wait                10000
 ```
 
