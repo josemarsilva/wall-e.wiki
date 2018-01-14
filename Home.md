@@ -58,11 +58,24 @@ wait                5000
 findElementByXPath  .//*[@id='lst-ib']
 click
 sendkeys            "Wall-e automation robot is saying: Hello world!"
-wait                5000
+wait                10000
 ```
 
 
-## 5.2. Wall-e Hello World in Google page
+## 5.2. Using 8 possibilities of args[i] from command line inside script
+
+```
+C:\> java -jar wall-e.jar -1 I -2 have -3 been -4 here!
+```
+
+```
+get                 "http://google.com"
+wait                5000
+findElementByXPath  .//*[@id='lst-ib']
+click
+sendkeys            "Wall-e automation robot arguments are args[1] args[2] args[3] args[4]"
+wait                10000
+```
 
 
 # 6. License
