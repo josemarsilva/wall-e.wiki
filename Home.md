@@ -41,7 +41,7 @@ usage: wall-e [options]
 | **findElementByXPath** | *xPath*      | Find an web element on the current page using xPath expression |
 | **get**                | *url*        | Get url                                       |
 | **selectOptionBy**     | *optionByType*, *optionByValue* | Select a combo-box with option. When *optionByType* is `visiableText` Then *optionByValue* is combo-box visible text to be selected. When *optionByType* is `index` Then *optionByValue* is combo-box index position to be selected. When *optionByType* is `value` Then *optionByValue* is combo-box value to be selected. |
-| **sendKeys**           | *keysToSend* | Send *keysToSend* to the last web element found |
+| **sendKeys**           | *expression* | Send keys evaluated by *expression* to the last web element found |
 | **wait**               | *millisecs*  | Wait millisecs amount of time                 |
 
 
