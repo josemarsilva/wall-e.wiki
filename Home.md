@@ -68,10 +68,13 @@ wait                10000
 Command line arguments parameters are usefull to pass username and password to script. It's dangerous store password inside a simple text file for wall-e script commands.
 
 ```
-C:\> java -jar wall-e.jar -1 I -2 have -3 been -4 here!
+C:\> java -jar wall-e.jar -f scriptfile.txt -1 I -2 have -3 been -4 here!
 ```
 
 ```
+#
+# scriptfile.txt
+#
 get                 "http://google.com"
 wait                5000
 findElementByXPath  .//*[@id='lst-ib']
