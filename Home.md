@@ -15,14 +15,14 @@
 C:\> java -jar wall-e.jar
 Missing required option: f
 usage: wall-e [options]
- -1,--args#1 <arg>      parameter argument #1 - use args[1] to reference inside script
- -2,--args#2 <arg>      parameter argument #2 - use args[2] to reference inside script
- -3,--args#3 <arg>      parameter argument #3 - use args[3] to reference inside script
- -4,--args#4 <arg>      parameter argument #4 - use args[4] to reference inside script
- -5,--args#5 <arg>      parameter argument #5 - use args[5] to reference inside script
- -6,--args#6 <arg>      parameter argument #6 - use args[6] to reference inside script
- -7,--args#7 <arg>      parameter argument #7 - use args[7] to reference inside script
- -8,--args#8 <arg>      parameter argument #8 - use args[8] to reference inside script
+ -1,--args#1 <arg>      parameter argument #1 - use `args[1]` to reference inside script
+ -2,--args#2 <arg>      parameter argument #2 - use `args[2]` to reference inside script
+ -3,--args#3 <arg>      parameter argument #3 - use `args[3]` to reference inside script
+ -4,--args#4 <arg>      parameter argument #4 - use `args[4]` to reference inside script
+ -5,--args#5 <arg>      parameter argument #5 - use `args[5]` to reference inside script
+ -6,--args#6 <arg>      parameter argument #6 - use `args[6]` to reference inside script
+ -7,--args#7 <arg>      parameter argument #7 - use `args[7]` to reference inside script
+ -8,--args#8 <arg>      parameter argument #8 - use `args[8]` to reference inside script
  -f,--scriptfile <arg>   script file to be executed
  -h,--help               shows usage help message
  -H,--help-command       shows script language sintax help
@@ -38,10 +38,8 @@ usage: wall-e [options]
 | **loadTableFrom**      | *tableName*, *dataSourceType*, *dataSource* | Load into *tableName* symbol data from datasource. When *dataSourceType* is `excel` Then *dataSource* is Excel filename specification. When *dataSourceType* is `htmlTable` Then *dataSource* is xPath of table web element to be loaded |
 | **findElementByXPath** | *xPath*      | Find an web element on the current page using xPath expression |
 | **get**                | *url*        | Get url                                       |
-| **restoreTextFrom**    | *variable*   | Restore text attribute value from variable to last web element found |
 | **selectOptionBy**     | *optionByType*, *optionByValue* | Select a combo-box with option. When *optionByType* is `visiableText` Then *optionByValue* is combo-box visible text to be selected. When *optionByType* is `index` Then *optionByValue* is combo-box index position to be selected. When *optionByType* is `value` Then *optionByValue* is combo-box value to be selected. |
 | **sendKeys**           | *keysToSend* | Send *keysToSend* to the last web element found |
-| **storeTextInto**      | *variable*   | Store into a variable the text value of last web element found |
 | **wait**               | *millisecs*  | Wait millisecs amount of time                 |
 
 
