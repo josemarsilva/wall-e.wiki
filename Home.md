@@ -85,6 +85,23 @@ sendkeyEnter
 wait                10000
 ```
 
+## 5.3. Get and set webElement's values, variable and expression calculations
+Sometimes you will need to get and set values into webElement of a webPage, store these values into variables and make some expression calculations with these values
+
+```
+get                             "http://eliasnogueira.com/arquivos_blog/selenium/desafio/1desafio/"
+wait                            5000
+findElementByXPath              .//*[@id='number1']
+setExpressionToVariable         lastWebElementFound             number1	
+findElementByXPath              .//*[@id='number2']
+setExpressionToVariable         lastWebElementFound             number2
+setExpressionToVariable         "number1 + number2"             sumResult	
+findElementByXPath              .//*[@name='soma']
+sendKeys                        sumResult
+wait                            15000
+findElementByXPath              .//*[@name='submit']
+click
+```
 
 # 6. License
 GNU GENERAL PUBLIC LICENSE - Version 3.0
