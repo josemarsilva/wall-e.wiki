@@ -112,6 +112,7 @@ GNU GENERAL PUBLIC LICENSE - Version 3.0
 * [[https://github.com/uklimaschewski/EvalEx]]
 * [[https://www.tutorialspoint.com/compiler_design/compiler_design_symbol_table.htm]]
 * [[https://www.guru99.com/xpath-selenium.html]]
+* [[http://eliasnogueira.com/arquivos_blog/selenium/desafio/]]
 
 ----
 
