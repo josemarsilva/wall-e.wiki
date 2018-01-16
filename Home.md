@@ -1,4 +1,4 @@
-# 1. Welcome to the Wall-e
+# 1. Welcome to the Wall-e automation
 
 *Wall-e*  is an automation script execution robot.
 
@@ -36,9 +36,10 @@ usage: wall-e [options]
 | \#                     |              | Remark all line.                          |
 | **clear**              |              | Clear the content of `lastWebElementFound` |
 | **click**              |              | Click on the `lastWebElementFound`         |
-| **if**                 | *expression* | Flow Control Conditional. When *expression* is true Then flow control goes to correspondent `then` command otherwise flow control goes to `else` command (if present on script) or to `endIf` command |
 | **loadTableFrom**      | *tableName*, *dataSourceType*, *dataSource* | Load into *tableName* symbol data from datasource. When *dataSourceType* is `excel` Then *dataSource* is Excel filename specification. When *dataSourceType* is `htmlTable` Then *dataSource* is xPath of table web element to be loaded |
+| **EndForEach**         |              | Loop flow control over *table*. Iterates each line of table allowing access to each column of table record (use forEach .. EndForEach) |
 | **findElementByXPath** | *xPath*      | Find an web element on the current page using xPath expression. Element found can be referenced by `lastWebElementFound` |
+| **forEach**            | *table*      | Loop flow control over *table*. Iterates each line of table allowing access to each column of table record (use forEach .. EndForEach) |
 | **get**                | *url*        | Get url                                       |
 | **selectOptionBy**     | *optionByType*, *optionByValue* | Select a combo-box with option. When *optionByType* is `visiableText` Then *optionByValue* is combo-box visible text to be selected. When *optionByType* is `index` Then *optionByValue* is combo-box index position to be selected. When *optionByType* is `value` Then *optionByValue* is combo-box value to be selected. |
 | **sendKeys**           | *keysToBeSent* | Send keys to `lastWebElementFound`. When *keysToBeSent* contains inside the text names of *variables* Then all *variables* names are replaced by *variable* contents value |
