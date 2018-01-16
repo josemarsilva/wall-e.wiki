@@ -109,14 +109,14 @@ click
 * Supose de following Excel file spreadsheet. First line of spreadsheet are the titles of columns of your table. Some columns must have no title, but they can't be addressed
 
 ```excel-file
-+--------------------------------------------------------------------------+
++----------------------------------------------------------------------------------------------------------------------------+
 |   A   |   B   |   C       |   D        |   E     |   F   |          G        |   H   |
-+-------+-------+-----------+------------+---------+-------+-------------------+-------+
-| Col_A | Col_B | Col_C     | Col_D      |         | Col_F | COL_G             | COL_H |
++-------+-------+-----------+------------+---------+-------+-------------------+---------------------------------------------+
+| Col_A | Col_B | Col_C     | Col_D      |         | Col_F | COL_G             | COL_H                                    
+   |
 | 1     | Um    | 1 - Um    | 25/04/1969 | R$ 0,01 |       | Wall-e English    | https://www.youtube.com/watch?v=ZisWjdjs-gM |
 | 2     | Dois  | 2 - Dois  | 21/07/1938 | R$ 2,02 | primo | Wall-e Portuguese | https://www.youtube.com/watch?v=m5_lIuBXKWk |
-| 3     | Treis | 3 - Treis | 11/09/2011 | R$ 5,02 | primo | Wall-e Automation | https://github.com/josemarsilva/wall-e/wiki
- |
+| 3     | Treis | 3 - Treis | 11/09/2011 | R$ 5,02 | primo | Wall-e Automation | https://github.com/josemarsilva/wall-e/wiki |
 ```
 
 * Script
