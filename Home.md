@@ -106,7 +106,7 @@ click
 
 ## 5.4. Manipulating table structures based on Excel files
 
-* Supose de following Excel file spreadsheet. First line of spreadsheet are the titles of columns of your table. Some columns must have no title, but they can't be addressed
+* Supose de following Excel file spreadsheet `example-1.xlsx`. First line of spreadsheet are the titles of columns of your table. Some columns must have no title, but they can't be addressed
 
 ```excel-file
 +----------------------------------------------------------------------------------------------------------------------------+
