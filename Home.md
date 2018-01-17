@@ -120,7 +120,18 @@ click
 ```
 
 * Script
-```
+```wall-e script
+#
+# Load into table structure 'tableFromXlsx' MS-Excel worksheet ...
+#
+loadTableFrom       tableFromXlsx      excel        ./doc/examples/example-1.xlsx
+#
+# Iterate table sctructure ...
+#
+forEach tableFromXlsx
+	get		http://www.google.com.br
+	wait	10000
+EndForEach
 ```
 
 
